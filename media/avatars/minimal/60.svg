@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <radialGradient id="g60" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#749BFF"/>
+      <stop offset="55%" stop-color="#3186FF"/>
+      <stop offset="100%" stop-color="#2A5298"/>
+    </radialGradient>
+  </defs>
+  <circle cx="64" cy="64" r="52" fill="url(#g60)" stroke="#749BFF" stroke-width="4"/>
+  <ellipse cx="47" cy="40" rx="16" ry="9" fill="#ffffff" opacity="0.2" transform="rotate(-22 47 40)"/>
+  <!-- Thoughtful raised eyebrow -->
+  <path d="M37 44 Q46 41 55 44" stroke="#121317" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M73 39 Q82 33 91 39" stroke="#121317" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <!-- Eyes looking slightly sideways -->
+  <circle cx="48" cy="55" r="6" fill="#121317"/>
+  <circle cx="84" cy="55" r="6" fill="#121317"/>
+  <circle cx="50" cy="53" r="2" fill="#F5F7FA"/>
+  <circle cx="86" cy="53" r="2" fill="#F5F7FA"/>
+  <!-- Slight thoughtful smirk -->
+  <path d="M49 78 Q65 81 79 75" stroke="#121317" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+</svg>

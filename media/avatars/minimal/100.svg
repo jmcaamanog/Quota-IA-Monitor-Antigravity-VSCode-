@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <radialGradient id="g100" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#749BFF"/>
+      <stop offset="48%" stop-color="#3186FF"/>
+      <stop offset="100%" stop-color="#00B95C"/>
+    </radialGradient>
+    <linearGradient id="rim100" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00E676"/>
+      <stop offset="100%" stop-color="#3186FF"/>
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="64" r="52" fill="url(#g100)" stroke="url(#rim100)" stroke-width="4"/>
+  <ellipse cx="47" cy="40" rx="16" ry="9" fill="#ffffff" opacity="0.22" transform="rotate(-22 47 40)"/>
+  <!-- Cool sunglasses -->
+  <rect x="27" y="45" width="32" height="18" rx="6" fill="#121317" stroke="#F5F7FA" stroke-width="2.5"/>
+  <rect x="69" y="45" width="32" height="18" rx="6" fill="#121317" stroke="#F5F7FA" stroke-width="2.5"/>
+  <path d="M59 52 Q64 49 69 52" stroke="#F5F7FA" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M33 50 L44 50" stroke="#749BFF" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+  <path d="M75 50 L86 50" stroke="#749BFF" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+  <!-- Confident grin -->
+  <path d="M44 76 Q64 94 84 76" stroke="#121317" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M47 77 Q64 88 81 77 Z" fill="#F5F7FA"/>
+  <!-- Sparkle -->
+  <path d="M104 22 L106.5 28.5 L113 31 L106.5 33.5 L104 40 L101.5 33.5 L95 31 L101.5 28.5 Z" fill="#FBBC04"/>
+</svg>

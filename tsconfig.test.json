@@ -1,0 +1,17 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "outDir": "out-test",
+    "sourceMap": false
+  },
+  "include": [
+    "src/types.ts",
+    "src/api/parser.ts",
+    "src/ui/avatarPaths.ts",
+    "src/i18n/en.ts",
+    "src/i18n/es.ts",
+    "src/i18n/index.ts",
+    "test/*.ts"
+  ]
+}

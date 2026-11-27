@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <radialGradient id="g80" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#8CB3FF"/>
+      <stop offset="55%" stop-color="#3186FF"/>
+      <stop offset="100%" stop-color="#19A0AD"/>
+    </radialGradient>
+  </defs>
+  <circle cx="64" cy="64" r="52" fill="url(#g80)" stroke="#749BFF" stroke-width="4"/>
+  <ellipse cx="47" cy="40" rx="16" ry="9" fill="#ffffff" opacity="0.22" transform="rotate(-22 47 40)"/>
+  <!-- Happy eyes -->
+  <circle cx="46" cy="54" r="6.5" fill="#121317"/>
+  <circle cx="82" cy="54" r="6.5" fill="#121317"/>
+  <circle cx="44" cy="51.5" r="2.2" fill="#F5F7FA"/>
+  <circle cx="80" cy="51.5" r="2.2" fill="#F5F7FA"/>
+  <!-- Soft cheeks -->
+  <ellipse cx="34" cy="68" rx="6" ry="3.5" fill="#749BFF" opacity="0.45"/>
+  <ellipse cx="94" cy="68" rx="6" ry="3.5" fill="#749BFF" opacity="0.45"/>
+  <!-- Relaxed smile -->
+  <path d="M46 75 Q64 89 82 75" stroke="#121317" stroke-width="5" fill="none" stroke-linecap="round"/>
+</svg>

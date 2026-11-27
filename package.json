@@ -1,0 +1,178 @@
+{
+  "name": "antigravity-quota-monitor",
+  "displayName": "%displayName%",
+  "description": "%description%",
+  "version": "1.0.0",
+  "publisher": "jmcaamanog",
+  "author": {
+    "name": "José Manuel Caamaño González (JMC)",
+    "url": "https://jmcaamanog.com"
+  },
+  "license": "MIT",
+  "homepage": "https://jmcaamanog.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jmcaamanog/antigravity-quota-monitor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jmcaamanog/antigravity-quota-monitor/issues"
+  },
+  "icon": "media/icon.png",
+  "galleryBanner": {
+    "color": "#121317",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Visualization",
+    "Other"
+  ],
+  "keywords": [
+    "antigravity",
+    "gemini",
+    "claude",
+    "gpt",
+    "ai",
+    "quota",
+    "usage",
+    "status-bar",
+    "multi-ai",
+    "avatar",
+    "jmcaamanog"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "antigravityQuota.openPanel",
+        "title": "%cmd.openPanel%"
+      },
+      {
+        "command": "antigravityQuota.refresh",
+        "title": "%cmd.refresh%"
+      },
+      {
+        "command": "antigravityQuota.diagnostics",
+        "title": "%cmd.diagnostics%"
+      },
+      {
+        "command": "antigravityQuota.toggleAnimation",
+        "title": "%cmd.toggleAnimation%"
+      },
+      {
+        "command": "antigravityQuota.selectAvatarPack",
+        "title": "%cmd.selectAvatarPack%"
+      },
+      {
+        "command": "antigravityQuota.chooseCustomAvatars",
+        "title": "%cmd.chooseCustomAvatars%"
+      }
+    ],
+    "configuration": {
+      "title": "%config.title%",
+      "properties": {
+        "antigravityQuota.refreshInterval": {
+          "type": "number",
+          "default": 60,
+          "minimum": 20,
+          "maximum": 3600,
+          "description": "%config.refreshInterval%"
+        },
+        "antigravityQuota.animate": {
+          "type": "boolean",
+          "default": true,
+          "description": "%config.animate%"
+        },
+        "antigravityQuota.avatarPack": {
+          "type": "string",
+          "enum": [
+            "jmc",
+            "minimal",
+            "custom"
+          ],
+          "enumDescriptions": [
+            "%config.avatarPack.jmc%",
+            "%config.avatarPack.minimal%",
+            "%config.avatarPack.custom%"
+          ],
+          "default": "jmc",
+          "description": "%config.avatarPack%"
+        },
+        "antigravityQuota.customAvatarDir": {
+          "type": "string",
+          "default": "",
+          "description": "%config.customAvatarDir%"
+        },
+        "antigravityQuota.statusBarMode": {
+          "type": "string",
+          "enum": [
+            "gemini",
+            "all",
+            "compact"
+          ],
+          "enumDescriptions": [
+            "%config.statusBarMode.gemini%",
+            "%config.statusBarMode.all%",
+            "%config.statusBarMode.compact%"
+          ],
+          "default": "gemini",
+          "description": "%config.statusBarMode%"
+        },
+        "antigravityQuota.statusBarLabel": {
+          "type": "string",
+          "default": "JMC",
+          "description": "%config.statusBarLabel%"
+        },
+        "antigravityQuota.theme": {
+          "type": "string",
+          "enum": [
+            "antigravity",
+            "vscode"
+          ],
+          "enumDescriptions": [
+            "%config.theme.antigravity%",
+            "%config.theme.vscode%"
+          ],
+          "default": "antigravity",
+          "description": "%config.theme%"
+        },
+        "antigravityQuota.language": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "en",
+            "es"
+          ],
+          "enumDescriptions": [
+            "%config.language.auto%",
+            "%config.language.en%",
+            "%config.language.es%"
+          ],
+          "default": "auto",
+          "description": "%config.language%"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "build": "node esbuild.config.mjs",
+    "watch": "node esbuild.config.mjs --watch",
+    "typecheck": "tsc --noEmit",
+    "test:compile": "tsc -p tsconfig.test.json",
+    "test": "npm run test:compile && node --test out-test/test/*.test.js",
+    "vscode:prepublish": "npm run build",
+    "package": "npx vsce package --no-dependencies"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/vscode": "^1.90.0",
+    "@vscode/vsce": "^3.2.1",
+    "esbuild": "^0.24.2",
+    "typescript": "^5.7.2"
+  }
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <radialGradient id="g0" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FF6E6A"/>
+      <stop offset="55%" stop-color="#D32F2F"/>
+      <stop offset="100%" stop-color="#4A0E0E"/>
+    </radialGradient>
+  </defs>
+  <circle cx="64" cy="66" r="50" fill="url(#g0)" stroke="#FC413D" stroke-width="4"/>
+  <!-- Dizzy stars above head -->
+  <path d="M40 12 L42 17 L47 19 L42 21 L40 26 L38 21 L33 19 L38 17 Z" fill="#FBBC04"/>
+  <path d="M64 6 L66.5 12 L72 14 L66.5 16 L64 22 L61.5 16 L56 14 L61.5 12 Z" fill="#FFE082"/>
+  <path d="M88 12 L90 17 L95 19 L90 21 L88 26 L86 21 L81 19 L86 17 Z" fill="#FBBC04"/>
+  <!-- X eyes -->
+  <path d="M39 50 L53 64 M53 50 L39 64" stroke="#121317" stroke-width="5" stroke-linecap="round"/>
+  <path d="M75 50 L89 64 M89 50 L75 64" stroke="#121317" stroke-width="5" stroke-linecap="round"/>
+  <!-- Knocked out zigzag mouth -->
+  <path d="M44 84 L54 78 L64 86 L74 78 L84 84" stroke="#121317" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
