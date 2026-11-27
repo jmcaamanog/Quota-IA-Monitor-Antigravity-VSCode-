@@ -4,6 +4,7 @@ on:
   push:
     tags:
       - 'v*'
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -32,8 +33,20 @@ jobs:
           files: ${{ steps.vsix.outputs.file }}
           generate_release_notes: true
       - name: Publish to Open VSX
-        if: ${{ secrets.OVSX_PAT != '' }}
-        run: npx ovsx publish "${{ steps.vsix.outputs.file }}" -p "${{ secrets.OVSX_PAT }}"
+        env:
+          OVSX_PAT: ${{ secrets.OVSX_PAT }}
+        run: |
+          if [ -n "$OVSX_PAT" ]; then
+            npx ovsx publish "${{ steps.vsix.outputs.file }}" -p "$OVSX_PAT"
+          else
+            echo "OVSX_PAT secret not set; skipping Open VSX publish."
+          fi
       - name: Publish to VS Code Marketplace
-        if: ${{ secrets.VSCE_PAT != '' }}
-        run: npx vsce publish --packagePath "${{ steps.vsix.outputs.file }}" -p "${{ secrets.VSCE_PAT }}"
+        env:
+          VSCE_PAT: ${{ secrets.VSCE_PAT }}
+        run: |
+          if [ -n "$VSCE_PAT" ]; then
+            npx vsce publish --packagePath "${{ steps.vsix.outputs.file }}" -p "$VSCE_PAT"
+          else
+            echo "VSCE_PAT secret not set; skipping VS Code Marketplace publish."
+          fi
