@@ -1,5 +1,5 @@
 {
-  "displayName": "Monitor de Cuota Antigravity (Multi-IA · JMC)",
+  "displayName": "Quota IA Monitor (Antigravity & VS Code · JMC)",
   "description": "Monitor Multi-IA en vivo (Gemini, Claude y GPT) para Antigravity y VS Code con avatares expresivos según tu cuota, packs personalizables y privacidad 100% local.",
   "cmd.openPanel": "Cuota Antigravity: Abrir panel principal",
   "cmd.refresh": "Cuota Antigravity: Actualizar ahora",

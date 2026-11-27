@@ -9,6 +9,9 @@ tsconfig.json
 tsconfig.test.json
 esbuild.config.mjs
 PUBLISHING.md
+CODE_OF_CONDUCT.md
+CONTRIBUTING.md
+SECURITY.md
 *.vsix
 *.map
 .gitignore

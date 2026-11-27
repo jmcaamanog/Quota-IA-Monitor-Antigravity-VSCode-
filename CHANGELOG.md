@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to **Antigravity Quota Monitor (Multi-AI · JMC)** are documented in this file.
+All notable changes to **Quota IA Monitor (Antigravity & VS Code · JMC)** are documented in this file.
 
 ## [1.0.0] - 2026-11-27
 

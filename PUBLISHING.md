@@ -1,22 +1,15 @@
 # Publishing Guide (GitHub, Open VSX & VS Code Marketplace)
 
-Follow these steps to publish **Antigravity Quota Monitor (Multi-AI · JMC)** to the real registries so anyone can install it directly from **Antigravity IDE**, **VS Code**, or **GitHub Releases**.
+Follow these steps to publish **Quota IA Monitor (Antigravity & VS Code · JMC)** to the real registries so anyone can install it directly from **Antigravity IDE**, **VS Code**, or **GitHub Releases**.
 
 ---
 
-## 1. Push the repository to GitHub
+## 1. Repository on GitHub
 
-Create a new public repository named `antigravity-quota-monitor` under your GitHub account (`jmcaamanog`):
-
-```bash
-# Using GitHub CLI (already authenticated on this machine):
-gh repo create jmcaamanog/antigravity-quota-monitor --public --source=. --remote=origin --push
-```
-
-Or push manually after creating the empty repo on GitHub:
+Official repository: **[https://github.com/jmcaamanog/Quota-IA-Monitor-Antigravity-VSCode-](https://github.com/jmcaamanog/Quota-IA-Monitor-Antigravity-VSCode-)**
 
 ```bash
-git remote add origin https://github.com/jmcaamanog/antigravity-quota-monitor.git
+git remote add origin https://github.com/jmcaamanog/Quota-IA-Monitor-Antigravity-VSCode-.git
 git push -u origin main
 ```
 

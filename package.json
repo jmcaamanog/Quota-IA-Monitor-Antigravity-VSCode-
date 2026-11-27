@@ -12,10 +12,10 @@
   "homepage": "https://jmcaamanog.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/jmcaamanog/antigravity-quota-monitor.git"
+    "url": "https://github.com/jmcaamanog/Quota-IA-Monitor-Antigravity-VSCode-.git"
   },
   "bugs": {
-    "url": "https://github.com/jmcaamanog/antigravity-quota-monitor/issues"
+    "url": "https://github.com/jmcaamanog/Quota-IA-Monitor-Antigravity-VSCode-/issues"
   },
   "icon": "media/icon.png",
   "galleryBanner": {

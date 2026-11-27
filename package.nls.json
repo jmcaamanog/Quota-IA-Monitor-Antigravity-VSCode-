@@ -1,5 +1,5 @@
 {
-  "displayName": "Antigravity Quota Monitor (Multi-AI · JMC)",
+  "displayName": "Quota IA Monitor (Antigravity & VS Code · JMC)",
   "description": "Live Multi-AI quota monitor (Gemini, Claude & GPT) for Antigravity & VS Code with expressive mood avatars, custom avatar packs, and 100% local privacy.",
   "cmd.openPanel": "Antigravity Quota: Open Dashboard Panel",
   "cmd.refresh": "Antigravity Quota: Refresh Now",
