@@ -28,6 +28,7 @@ jobs:
         id: vsix
         run: echo "file=$(ls -1 *.vsix | head -n 1)" >> "$GITHUB_OUTPUT"
       - name: Create GitHub Release
+        if: startsWith(github.ref, 'refs/tags/')
         uses: softprops/action-gh-release@v2
         with:
           files: ${{ steps.vsix.outputs.file }}
@@ -37,7 +38,7 @@ jobs:
           OVSX_PAT: ${{ secrets.OVSX_PAT }}
         run: |
           if [ -n "$OVSX_PAT" ]; then
-            npx ovsx publish "${{ steps.vsix.outputs.file }}" -p "$OVSX_PAT"
+            npx -y ovsx publish "${{ steps.vsix.outputs.file }}" -p "$OVSX_PAT"
           else
             echo "OVSX_PAT secret not set; skipping Open VSX publish."
           fi
@@ -46,7 +47,7 @@ jobs:
           VSCE_PAT: ${{ secrets.VSCE_PAT }}
         run: |
           if [ -n "$VSCE_PAT" ]; then
-            npx vsce publish --packagePath "${{ steps.vsix.outputs.file }}" -p "$VSCE_PAT"
+            npx -y @vscode/vsce publish --packagePath "${{ steps.vsix.outputs.file }}" -p "$VSCE_PAT"
           else
             echo "VSCE_PAT secret not set; skipping VS Code Marketplace publish."
           fi
